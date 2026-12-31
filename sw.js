@@ -1,5 +1,5 @@
 /* Thunder Type service worker: sab kuch phone mein save, offline bhi chale */
-const CACHE = "thunder-type-v3";
+const CACHE = "thunder-type-v4";
 const CORE = [
   "./", "./index.html", "./manifest.json", "./logo.png",
   "./icon-192.png", "./icon-512.png",
